@@ -11,8 +11,15 @@
             <input type="email" name="email" placeholder="Email" required>
             <input type="password" name="password" placeholder="Password" required>
             <input type="password" name="password_confirmation" placeholder="Confirm Password" required>
+            <input value="User" disabled readonly style="pointer-events:none; background:#eee; color:#666;">
+
 
             <button type="submit">Register</button>
+
+            <p class="auth-link">
+                Register like a chef
+                <a href="/register-chef">Register</a>
+            </p>
 
             <p class="auth-link">
                 Already have an account?
