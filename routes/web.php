@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ChefController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\MenuController;
 use App\Http\Controllers\MenuItemController;
@@ -8,7 +9,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AuthController;
 
-Route::get('/welcome', [HomeController::class, 'index']);
+Route::get('/', [HomeController::class, 'index']);
 
 Route::get('/dashboard', function () {
     return view('dashboard');
@@ -25,6 +26,8 @@ Route::post('/login', [AuthController::class, 'login']);
 
 Route::get('/register', [AuthController::class, 'registerForm'])->name('register');
 Route::post('/register', [AuthController::class, 'register']);
+Route::get('/register-chef', [ChefController::class, 'index'])->name('chefRegister');
+Route::post('/register/chef', [ChefController::class, 'storeChef'])->name('chefRegister.store');
 
 Route::post('/logout', function () {
     Auth::logout();
