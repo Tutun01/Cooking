@@ -10,12 +10,14 @@
             <input type="email" name="email" placeholder="Email" required>
             <input type="password" name="password" placeholder="Password" required>
 
+
             <button type="submit">Login</button>
 
             <p class="auth-link">
                 Don’t have an account?
                 <a href="/register">Register</a>
             </p>
+
         </form>
     </div>
 @endsection
